@@ -51,20 +51,20 @@
     "rimraf": "^3.0.2",
     "smtp-connection": "4.0.2",
     "smtp-server": "3.5.0",
-    "socket.io": "2.2.0",
+    "socket.io": "2.5.0",
     "strip-tags": "^0.1.1",
     "wildstring": "1.0.9"
   },
   "devDependencies": {
     "expect": "^1.20.2",
-    "got": "^9.6.0",
+    "got": "^15.0.1",
     "http-proxy-middleware": "0.19.1",
-    "mocha": "^7.1.1",
-    "node-sass": "^4.13.1",
-    "nodemailer": "^6.4.2",
+    "mocha": "^11.7.5",
+    "node-sass": "^9.0.0",
+    "nodemailer": "^8.0.5",
     "nodemon": "^2.0.2",
     "nyc": "^14.1.1",
-    "standard": "^12.0.1"
+    "standard": "^17.1.2"
   },
   "engines": {
     "node": ">=10.0.0"
